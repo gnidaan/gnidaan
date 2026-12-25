@@ -28,4 +28,4 @@ I am a seasoned Software Engineer focused on developing and delivering robust, s
 
 📫 **Let's connect!** I am open to discussing opportunities in backend architecture, full-stack development, and challenging cloud roles.
 
-[LinkedIn](https://www.linkedin.com/in/nidaan-gaddpawar/) | [Portfolio](https://my-portfolio-bee88.web.app/)
+[LinkedIn](https://www.linkedin.com/in/nidaan-gaddpawar/) | [Portfolio](https://nidaan-gaddpawar.web.app/)
